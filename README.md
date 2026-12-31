@@ -1,35 +1,28 @@
-# Mapping Mangrove Forests in Hawke's Bay Beach to Joho Coastal Stretch, Karachi, Pakistan
+# Mangroves from Karachi to Keti Bandar
 
-This repository contains code and resources for mapping and conserving mangrove forests in the Hawke's Bay Beach to Joho Coastal Stretch, located along the southern coast of Karachi, Pakistan.
+A Google Earth Engine script that shows the mangrove forests on the coast of Sindh, Pakistan, in the year 2000.
 
-## Key Features
+![Mangroves in red along the coast south of Karachi](images/mangrove_map.png)
 
-- Utilizes Google Earth Engine for geospatial analysis and mapping.
-- Incorporates data from NASA, IUCN, and the Global Mangrove Forests Distribution product.
-- Provides scripts and notebooks for data processing, analysis, and visualization.
-- Highlights the ecological importance of mangrove ecosystems.
-- Aids in identifying priority areas for mangrove conservation.
-- Promotes environmental awareness, mangrove conservation, and climate change mitigation.
+## Run it
 
-![geeee](https://github.com/adnanabbasshah/Mapping_Mangrove_Forests/assets/106626201/8cdffa63-b40d-4d98-8c20-3f800ab58286)
+1. Open the [Earth Engine code editor](https://code.earthengine.google.com).
+2. Paste [`mangrove_map.js`](mangrove_map.js) and press **Run**.
 
+The script draws the study area, the mangroves in red and a legend, and counts the mangrove pixels. To use another coast, change `geometry`.
 
-## Usage
-- Explore the code and resources in the respective folders.
-- Refer to the documentation for detailed information.
+## Data
 
-## Contributions
+[Global Mangrove Forests Distribution, 2000](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_MANGROVE_FORESTS), made from Landsat images at 30 m.
 
-Contributions to this project are welcome! Whether you're interested in improving the mapping algorithms, enhancing data visualization, or contributing to the documentation, your efforts can help further our understanding of mangrove ecosystems and contribute to their conservation.
+## See also
 
-
-## Tags
-
-Mangrove Conservation, Environmental Mapping, Climate Change
+[The Rings of a Forest](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/), a film about the same forest from 1988 to 2026.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+[MIT](LICENSE)
 
 ---
-Feel free to customize this template with specific details about your project and any additional sections you want to include in your README.
+
+By Adnan Abbas Shah · [Portfolio](https://adnanabbasshah.netlify.app) · [Research site](https://adnanabbasshah.github.io) · [More maps and films](https://github.com/adnanabbasshah/visualizations)

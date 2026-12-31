@@ -48,7 +48,7 @@ var state = mangrov.reduceRegion({
 });
 
 // Print the mangrove area
-print("Mangrove area (square meters):", state);
+print("Mangrove pixels (30 m):", state);
 
 
 // Define the legend colors and labels
