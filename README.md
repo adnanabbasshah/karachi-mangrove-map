@@ -1,28 +1,31 @@
 # Mangroves from Karachi to Keti Bandar
 
-A Google Earth Engine script that shows the mangrove forests on the coast of Sindh, Pakistan, in the year 2000.
+The mangrove forests on the coast of Sindh, Pakistan, in the year 2000.
 
 ![Mangroves in red along the coast south of Karachi](images/mangrove_map.png)
 
-## Run it
+## How to make one
 
-1. Open the [Earth Engine code editor](https://code.earthengine.google.com).
-2. Paste [`mangrove_map.js`](mangrove_map.js) and press **Run**.
+1. **Draw the study area.** I followed the coast from Karachi to Keti Bandar by hand.
+2. **Add the forest.** The global mangrove map of the year 2000 is ready to use in Google Earth Engine.
+3. **Cut it to the study area** and give it one clear colour, so the forest stands out from the mud and the water.
+4. **Count the pixels.** Each one is about 30 m wide, so the count can be turned into an area.
+5. **Add a legend.**
 
-The script draws the study area, the mangroves in red and a legend, and counts the mangrove pixels. To use another coast, change `geometry`.
+**Tools:** Google Earth Engine
 
 ## Data
 
 [Global Mangrove Forests Distribution, 2000](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_MANGROVE_FORESTS), made from Landsat images at 30 m.
 
-## See also
+## See how it changed
 
-[The Rings of a Forest](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/), a film about the same forest from 1988 to 2026.
+[![The Rings of a Forest](https://raw.githubusercontent.com/adnanabbasshah/visualizations/main/indus-delta-mangroves/preview.webp)](https://github.com/adnanabbasshah/visualizations/blob/main/indus-delta-mangroves/README.md)
 
-## License
-
-[MIT](LICENSE)
+[The Rings of a Forest](https://github.com/adnanabbasshah/visualizations/blob/main/indus-delta-mangroves/README.md) is my film about the mangroves of the Indus delta from 1988 to 2026.
 
 ---
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 By Adnan Abbas Shah · [Portfolio](https://adnanabbasshah.netlify.app) · [Research site](https://adnanabbasshah.github.io) · [More maps and films](https://github.com/adnanabbasshah/visualizations)
